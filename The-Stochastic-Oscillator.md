@@ -17,5 +17,4 @@ where n= period in Bars, Low(n) = lowest Low in the last n bars, High(n) = highe
 * If %K does not go below 15% or go above 85%, then the trend is weak and trading should be avoided.
 * Leading Indicators often are combined with a Lagging Indicator (MA) to confirm Price Trend is underway. 
 * A short period HEMA indicator is good for use as a Stochastic trend confirmation.
-* Some trading strategies enter and close Buy and Sell trades when the %K line crosses the %D line.
-* This strategy may miss out when Price establishes higher Highs and lower Lows.
+* Some trading strategies enter and close Buy and Sell trades when the %K line crosses the %D line. This strategy may miss out when Price establishes higher Highs and lower Lows.
